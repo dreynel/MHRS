@@ -1,0 +1,20 @@
+# Environment & Secrets (copy .env.example to .env on each laptop)
+.env
+
+# User-uploaded runtime files (keep directory structure via .gitkeep)
+uploads/ids/*
+!uploads/ids/.gitkeep
+uploads/receipts/*
+!uploads/receipts/.gitkeep
+uploads/rooms/*
+!uploads/rooms/.gitkeep
+uploads/gallery/*
+!uploads/gallery/.gitkeep
+
+# Logs & OS/Editor artifacts
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

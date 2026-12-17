@@ -1,0 +1,148 @@
+Total paragraphs: 157
+Total tables: 4
+
+P[0] (NoStyle): [PROJECT TITLE IN CAPITAL LETTERS]
+P[3] (NoStyle): An IT Capstone Project
+P[5] (NoStyle): Presented to
+P[6] (NoStyle): the Faculty of the [Program Name]
+P[7] (NoStyle): [University / Campus Name]
+P[8] (NoStyle): [Campus Address]
+P[10] (NoStyle): In Partial Fulfillment
+P[11] (NoStyle): of the Requirements for the Degree
+P[12] (NoStyle): [Degree Name]
+P[14] (NoStyle): by:
+P[15] (NoStyle): [Member 1]
+P[16] (NoStyle): [Member 2]
+P[17] (NoStyle): [Member 3]
+P[19] (NoStyle): [Month Year]
+P[20] (Front Matter Heading): APPROVAL SHEET
+P[21] (Body Text Indented): This capstone project is entitled “[PROJECT TITLE],” prepared and submitted by [NAMES], in partial fulfillment of the requirements for the degree [DEGREE], and is hereby recommended for approval.
+P[22] (NoStyle): [ADVISER NAME, Degree]
+P[23] (NoStyle): Adviser
+P[25] (Body Text Indented): It passed the final defense on [date], and was approved by the Defense Committee in [month year], with a grade of PASSED.
+P[26] (NoStyle): [PANEL CHAIR, Degree]
+P[27] (NoStyle): Panel Chair / Subject Instructor
+P[29] (NoStyle): [MEMBER, Degree]          [MEMBER, Degree]
+P[30] (NoStyle): Member                                        Member
+P[32] (Body Text Indented): Accepted and approved for partial fulfillment of the requirements for the degree [DEGREE].
+P[33] (NoStyle): [CAMPUS ADMINISTRATOR, Degree]
+P[34] (NoStyle): Campus Administrator
+P[36] (NoStyle): Date
+P[37] (Front Matter Heading): ACKNOWLEDGEMENT
+P[38] (Body Text Indented): [Thank the adviser, panel, institution, respondents, family, and God. Written in third person (“the researchers”), double-spaced, first line indented 0.5".]
+P[39] (NoStyle): [Initials of researchers]
+P[40] (NoStyle): [Month Year]
+P[41] (NoStyle): [PROJECT TITLE]
+P[42] (NoStyle): [Researcher 1]
+P[43] (NoStyle): [Researcher 2]
+P[44] (Front Matter Heading (no break)): ABSTRACT
+P[45] (Abstract Text): [One block paragraph: problem, system developed and its modules, SDLC model used, tools, testing performed, evaluation standard and overall mean/interpretation. Justified, double-spaced, first line indented 0.5".]
+P[46] (Front Matter Heading): TABLE OF CONTENTS
+P[47] (Front Matter Heading): LIST OF TABLES
+P[48] (NoStyle): Table 1  [Title of table]	[page]
+P[49] (NoStyle): Table 2  [Title of table]	[page]
+P[50] (Front Matter Heading): LIST OF FIGURES
+P[51] (NoStyle): Figure 1  [Title of figure]	[page]
+P[52] (NoStyle): Figure 2  [Title of figure]	[page]
+P[53] (Front Matter Heading): LIST OF APPENDICES
+P[54] (NoStyle): Appendix A  [Title]	[page]
+P[55] (NoStyle): Appendix B  [Title]	[page]
+P[57] (Heading 1): Chapter I
+INTRODUCTION
+P[58] (Heading 2): Background of the Study
+P[59] (Guide Note (delete)): [Module guide — write 5–6 paragraphs: (1) general topic and its importance; (2) your institution/program; (3) the current manual process or problem; (4) the gap or need; (5) the proposed system; (6) expected benefits.]
+P[60] (Body Text Indented): [Paragraph 1.]
+P[61] (Heading 2): Objectives of the Study
+P[62] (Guide Note (delete)): [Module guide — 1 general objective + specific objectives, each starting with a lowercase action verb (develop, manage, generate, evaluate) and covering one core function.]
+P[63] (Body Text Indented): The main objective of the study was to [general objective].
+P[64] (Body Text Indented): Specifically, the study aimed to:
+P[65] (Objective Item): [create a database of …];
+P[66] (Objective Item): [manage user accounts for …];
+P[67] (Objective Item): [record and monitor …];
+P[68] (Objective Item): [generate reports …]; and
+P[69] (Objective Item): [evaluate the system using ISO 25010 software quality standards.]
+P[70] (Heading 2): Conceptual Framework of the Study
+P[71] (Guide Note (delete)): [Module guide — IPO model: Input → Process → Output, with the System’s Evaluation box feeding back to all three. Introduce the figure first, show it, then describe Input, Process, Output in paragraph form.]
+P[72] (Body Text Indented): Figure 1 shows the conceptual framework of this study.
+P[73] (Guide Note (delete)): [Insert figure here — centered, fit within the 1.5" left / 1" right margins]
+P[74] (Figure Caption): Figure 1. Conceptual Framework of the Study
+P[75] (Body Text Indented): [Describe the framework: input stage, process stage, output stage, and the evaluation feedback loop.]
+P[76] (Heading 2): Definition of Terms
+P[77] (Guide Note (delete)): [Module guide — alphabetical order. Each term: conceptual definition with APA citation, then operational definition starting with “In this study,”. Term is italicized, followed by a period.]
+P[78] (Body Text Indented): [Term]. [Conceptual definition] ([Author], [Year]).
+P[79] (Body Text Indented): In this study, [term] refers to [operational definition].
+P[80] (Heading 2): Significance of the Study
+P[81] (Guide Note (delete)): [Module guide — one paragraph per stakeholder: Faculty, Laboratory Staff/Users, Students, Program Coordinator, University, Future Researchers.]
+P[82] (Body Text Indented): [Stakeholder] – [why the system matters to them.]
+P[83] (Heading 2): Scope and Limitations of the Study
+P[84] (Guide Note (delete)): [Module guide — Scope: modules, users, environment (LAN/web), tools, automated processes (use: allows, includes, supports, automates, enables). Limitations: what it does NOT cover (use: does not support, is limited to, is not designed for, does not include).]
+P[85] (Body Text Indented): This study focuses on [scope].
+P[86] (Body Text Indented): The system has the following limitations: [limitations].
+P[87] (Heading 1): Chapter II
+REVIEW OF RELATED LITERATURE
+P[88] (Body Text Indented): This chapter presents a review of related literature and studies that provide the foundation of the proposed system.
+P[89] (Heading 2): Related Literature
+P[90] (Guide Note (delete)): [Module guide — 3–5 core concepts (e.g., inventory/records systems, database systems, ISO 25010). For each: a short sub-heading, a paraphrased summary with APA 7th in-text citation, then one sentence linking it to your system.]
+P[91] (Heading 3): [Concept 1]
+P[92] (Body Text Indented): [Author] ([Year]) [paraphrased explanation]. This literature supports [link to your system].
+P[93] (Heading 2): Related Studies
+P[94] (Guide Note (delete)): [Module guide — 3–5 similar local/foreign studies. For each: sub-heading (study title), author(s) and year, purpose, features/results, and how it differs from or resembles your system.]
+P[95] (Heading 3): [Title of Related Study 1]
+P[96] (Body Text Indented): [Author] ([Year]) developed [system] to [purpose]. [Features/results.] [Similarity or difference with the proposed system.]
+P[97] (Heading 2): Table of Comparison
+P[98] (Guide Note (delete)): [Module guide — features in the left column, each study across the top, last column “This Study”. Use ✓ / ✗.]
+P[99] (Body Text Indented): Table 1 presents the comparison of the related studies with the proposed system.
+P[100] (Table Number): Table 1
+P[101] (Table Title): System Comparison of the Related Studies with the Proposed System
+P[103] (Heading 2): Synthesis
+P[104] (Body Text Indented): [Summarize what the literature and studies show, and how the proposed system builds on them and what new contribution it makes.]
+P[105] (Heading 1): Chapter III
+METHODOLOGY
+P[106] (Heading 2): Project Description
+P[107] (Guide Note (delete)): [Module guide — what the system is and its purpose; target users; core functions/modules; development tools (PHP, MySQL, etc.); environment (LAN, web, mobile, offline).]
+P[108] (Body Text Indented): The [System Name] was developed to [purpose]. The system is intended to be used by [users] to [functions].
+P[109] (Heading 2): Project Development Process
+P[110] (Guide Note (delete)): [Module guide — state the model (Prototyping Model) and describe each phase: Requirements Gathering, Quick Design, Prototype Development, User Evaluation, Refinement, Testing, Deployment. Include the SDLC figure.]
+P[111] (Body Text Indented): The development of the system followed the [model], an iterative approach that [description].
+P[112] (Body Text Indented): Figure 2 shows the [model] used in developing the system.
+P[113] (Guide Note (delete)): [Insert figure here — centered, fit within the 1.5" left / 1" right margins]
+P[114] (Figure Caption): Figure 2. [Development Model / SDLC Diagram]
+P[115] (Heading 3): Requirements Gathering
+P[116] (Body Text Indented): [Activities done in this phase.]
+P[117] (Heading 3): Quick Design
+P[118] (Body Text Indented): [Activities done in this phase.]
+P[119] (Heading 2): UML Diagrams
+P[120] (Guide Note (delete)): [Module guide — Use Case, Activity, Class, Sequence, and System Architecture diagrams. For each: a lead-in sentence (“Figure N shows …”), the figure, then the caption below it. One figure per user role if the roles differ.]
+P[121] (Heading 3): Use Case Diagram
+P[122] (Body Text Indented): Figure 3 shows the use case diagram of the [actor].
+P[123] (Guide Note (delete)): [Insert figure here — centered, fit within the 1.5" left / 1" right margins]
+P[124] (Figure Caption): Figure 3. Use Case Diagram of the [Actor]
+P[125] (Heading 3): Activity Diagram
+P[126] (Heading 3): Class Diagram
+P[127] (Heading 3): Sequence Diagram
+P[128] (Heading 3): System Architecture
+P[129] (Heading 2): Requirement Analysis
+P[130] (Guide Note (delete)): [Module guide — minimum hardware (CPU, RAM, storage, display, network) and software (OS, server stack, DBMS, browser, tools).]
+P[131] (Body Text Indented): Table 2 shows the hardware specification required to run the system.
+P[132] (Table Number): Table 2
+P[133] (Table Title): Hardware Specification
+P[135] (Body Text Indented): Table 3 shows the software specification required to run the system.
+P[136] (Table Number): Table 3
+P[137] (Table Title): Software Specification
+P[139] (Heading 2): System Evaluation
+P[140] (Guide Note (delete)): [Module guide — ISO 25010 criteria: Functionality, Usability, Reliability, Performance, Maintainability, Portability, Security, Compatibility; rated 1–5 per the scale below.]
+P[141] (Body Text Indented): The system was evaluated by [number] respondents using an ISO 25010-based questionnaire rated on a five-point Likert scale. Table 4 shows the rating scale used in interpreting the results.
+P[142] (Table Number): Table 4
+P[143] (Table Title): Five-Point Likert Scale
+P[145] (Heading 2): Data Gathering Instrument
+P[146] (Body Text Indented): [Describe the ISO 25010-based questionnaire: number of items, quality characteristics covered, 5-point Likert scale.]
+P[147] (Heading 2): Respondents of the Study
+P[148] (Body Text Indented): [State respondent groups and numbers (e.g., IT experts and domain experts) and the sampling method.]
+P[149] (Heading 2): Data Analysis Procedure and Statistical Treatment
+P[150] (Body Text Indented): The mean was computed for each category using the formula: Mean = Sum of Ratings ÷ Number of Respondents. The computed means were interpreted using the scale in Table 4.
+P[151] (Front Matter Heading): REFERENCES
+P[152] (Guide Note (delete)): [APA 7th: alphabetical by first author, hanging indent 0.5", double-spaced, titles of books/journals italicized.]
+P[153] (Reference Entry): Coronel, C., & Morris, S. (2016). Database systems: Design, implementation, & management (12th ed.). Cengage Learning.
+P[154] (Appendix Heading): APPENDICES
+P[155] (Appendix Heading): Appendix A
+P[156] (Appendix Heading): [TITLE OF APPENDIX]
